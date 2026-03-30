@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>키오스크</title>
+
+<style>
+body {
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+button {
+  width: 80%;
+  padding: 20px;
+  margin: 10px;
+  font-size: 24px;
+  border-radius: 10px;
+}
+
+.total {
+  font-size: 30px;
+  margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🥤 음료 선택</h1>
+
+<button onclick="add(2000)">아이스티 (2000원)</button>
+<button onclick="add(3000)">커피 (3000원)</button>
+<button onclick="add(3500)">🔥 아샷추 (3500원)</button>
+
+<div class="total" id="total">총 금액: 0원</div>
+
+<button onclick="reset()">초기화</button>
+
+<script>
+let total = 0;
+
+function add(price){
+  total += price;
+  document.getElementById("total").innerText = "총 금액: " + total + "원";
+}
+
+function reset(){
+  total = 0;
+  document.getElementById("total").innerText = "총 금액: 0원";
+}
+</script>
+
+</body>
+</html>
